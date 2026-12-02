@@ -1,0 +1,51 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.5",
+    "archiveSha256": "5c71fbd5edcee4c677bc9d5dc8eb98c120d2f0ed0460955b41e7c2c688bc91b0"
+  },
+  "resources": [
+    {
+      "code": "REF-OSG-8555900",
+      "kind": "cutter",
+      "definition": "definitions/cutter/osg-8555900.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/osg-8555900.json",
+      "byteSize": 927,
+      "sha256": "dcce02506c95fe8381c1b38f87a85094ae4fb88ae4d33c177ac92fecb5618547",
+      "source": "Independently authored from OSG catalog dimensions",
+      "license": "licenses/osg-8555900-source-notes.md"
+    },
+    {
+      "path": "assets/previews/cutter/osg-8555900.json",
+      "byteSize": 174,
+      "sha256": "0a32ebaece101a0c098b0098bd86d90d48b0de2ef1ad8bd16f6a9517c99b1a87",
+      "source": "Independently authored from OSG catalog dimensions",
+      "license": "licenses/osg-8555900-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-8555900-display.brep",
+      "byteSize": 91371,
+      "sha256": "429f434f3f1755ca1ceb23124f998681293ffde01a256b3442fa838885dcd91c",
+      "source": "Independently authored from OSG catalog dimensions",
+      "license": "licenses/osg-8555900-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-8555900-envelope.brep",
+      "byteSize": 1098,
+      "sha256": "abaad99b884d8f5d6a44abd38169d876916e8d08d3d003771ee386ea36e09bd3",
+      "source": "Independently authored from OSG catalog dimensions",
+      "license": "licenses/osg-8555900-source-notes.md"
+    },
+    {
+      "path": "licenses/osg-8555900-source-notes.md",
+      "byteSize": 1177,
+      "sha256": "122d7aed0a208094d4501c58fee8fa47491ebe4c2c2a5006118f4470c4548c51",
+      "source": "https://osgtool.com/8555900/",
+      "license": "Apache-2.0"
+    }
+  ]
+}

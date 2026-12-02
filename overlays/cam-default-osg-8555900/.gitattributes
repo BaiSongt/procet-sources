@@ -1,0 +1,4 @@
+default-pack-delta/** -text
+*.brep binary
+README.md text eol=lf
+*.py text eol=lf

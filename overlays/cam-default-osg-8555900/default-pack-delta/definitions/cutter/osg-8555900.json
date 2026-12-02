@@ -1,0 +1,24 @@
+{
+  "code": "REF-OSG-8555900",
+  "kind": "cutter",
+  "name": "OSG AE-VMS 8555900 Ø10 平底立铣刀（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "flat_end_mill"
+    },
+    "cuttingDiameterMm": 10,
+    "shankDiameterMm": 10,
+    "overallLengthMm": 80,
+    "fluteLengthMm": 22,
+    "shoulderLengthMm": 22,
+    "fluteCount": 4,
+    "notes": "公开目录型号 OSG AE-VMS 8555900，硬质合金，DUARISE 涂层，目录螺旋角 37–40°。刀肩长度采用公开切削刃长作为保守代理。自建外径包络和示意刀槽，供应商目录信息需由项目工程人员与实际库存、装夹及材料状态核对。"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/osg-8555900-display.brep",
+    "collision": "assets/procedural/cutter/osg-8555900-envelope.brep"
+  },
+  "geometryStatus": "available"
+}
