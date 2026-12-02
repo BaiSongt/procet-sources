@@ -1,0 +1,45 @@
+{
+  "id": "cam-default",
+  "resources": [
+    {
+      "code": "REF-C-DURA-1K333-D4",
+      "kind": "cutter",
+      "definition": "definitions/cutter/ref-c-sandvik-dura-1k333-0400-xa.json"
+    },
+    {
+      "code": "REF-A-DURA-1K333-D4-BT40",
+      "kind": "tool_assembly",
+      "definition": "definitions/tool_assembly/ref-a-sandvik-dura-1k333-0400-xa-bt40.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/ref-c-sandvik-dura-1k333-0400-xa.json",
+      "byteSize": 1016,
+      "sha256": "626b4531b5cd3c7b43b8e329ea479f7d8a9821100f6f6bb00506fca850698e7d",
+      "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "definitions/tool_assembly/ref-a-sandvik-dura-1k333-0400-xa-bt40.json",
+      "byteSize": 1158,
+      "sha256": "2a3a08660228a5417a7dd5d9a6c329176c50502f402019605396d1a965d10f04",
+      "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/ref-c-sandvik-dura-1k333-0400-xa.brep",
+      "byteSize": 3166,
+      "sha256": "600f0e1e637115b994f5eb706ae2c7b1be5408b777798a7a9e45d7a334c59d07",
+      "source": "procet://engineering-envelope/20261202/coromill-dura-1k333-d4",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/procedural/tool_assembly/ref-a-sandvik-dura-1k333-0400-xa-bt40.brep",
+      "byteSize": 6127,
+      "sha256": "f1c92856225f8c4224fe49cbad1f6193275651972c3000640c16b2fab46231c8",
+      "source": "procet://engineering-envelope/20261202/coromill-dura-1k333-d4",
+      "license": "licenses/source-notes.md"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "code": "REF-C-DURA-1K333-D4",
+  "kind": "cutter",
+  "name": "CoroMill Dura 1K333-0400-XA Ø4 平底立铣刀（目录参考）",
+  "parameters": {
+    "shape": {
+      "kind": "flat_end_mill"
+    },
+    "cuttingDiameterMm": 4,
+    "shankDiameterMm": 6,
+    "overallLengthMm": 57,
+    "fluteLengthMm": 8,
+    "shoulderLengthMm": 14.5,
+    "fluteCount": 3,
+    "notes": "目录型号 1K333-0400-XA 1730。超硬回转包络按 0.13 mm × 45° 端角倒角及柄部过渡建模，实际刃形、参数和适用材料待装机核验。"
+  },
+  "source": {
+    "url": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0",
+    "catalogPartNumber": "1K333-0400-XA 1730"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/ref-c-sandvik-dura-1k333-0400-xa.brep",
+    "collision": "assets/procedural/cutter/ref-c-sandvik-dura-1k333-0400-xa.brep"
+  },
+  "geometryStatus": "available"
+}

@@ -1,0 +1,40 @@
+{
+  "code": "REF-A-DURA-1K333-D4-BT40",
+  "kind": "tool_assembly",
+  "name": "CoroMill Dura Ø4 / BT40 ER 组件（目录参考）",
+  "parameters": {
+    "cutterStickoutMm": 18,
+    "gaugeLengthMm": 98,
+    "assemblyFrame": {
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "zAxis": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "xAxis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "notes": "参考定位按已有 BT40 工程刀柄和 Ø6 柄径建模，实际夹套、装刀长度与几何安全包络待装机核验。"
+  },
+  "dependencyCodes": {
+    "cutter": "REF-C-DURA-1K333-D4",
+    "holder": "TCAT-H-BT40-COLLET-D1-10-A80"
+  },
+  "holderSpindleInterface": "bt40",
+  "sourceNote": "Sandvik Coromant CoroMill Dura 目录和已登记 BT40 ER 参考刀柄",
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/tool_assembly/ref-a-sandvik-dura-1k333-0400-xa-bt40.brep",
+    "collision": "assets/procedural/tool_assembly/ref-a-sandvik-dura-1k333-0400-xa-bt40.brep"
+  },
+  "geometryStatus": "available"
+}
