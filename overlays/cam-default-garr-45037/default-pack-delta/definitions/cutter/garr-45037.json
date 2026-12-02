@@ -1,0 +1,42 @@
+{
+  "code": "REF-GARR-45037",
+  "kind": "cutter",
+  "name": "GARR 820MA 45037 Ø2 平底立铣刀（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "flat_end_mill"
+    },
+    "cuttingDiameterMm": 2,
+    "shankDiameterMm": 3,
+    "overallLengthMm": 38,
+    "fluteLengthMm": 8,
+    "shoulderLengthMm": 8,
+    "fluteCount": 2,
+    "notes": "目录型号 GARR TOOL 820MA EDP 45037。刀肩长度采用名义刃长作为代理。自建阶梯旋转包络用于名义参考。核验实体刀具、装夹和工步后方可用于项目放行。",
+    "performance": {
+      "substrate": "solid_carbide",
+      "coating": "tialn",
+      "helixAngleDeg": 30,
+      "coolantThrough": false,
+      "applicationMaterials": [],
+      "dataSource": "GARR TOOL 820MA EDP 45037 公共目录",
+      "centerCuttingEvidence": {
+        "manufacturer": "GARR TOOL",
+        "model": "820MA EDP 45037",
+        "catalogUrl": "https://www.garrtool.com/wp-content/uploads/2018/11/END_MILLS.pdf#page=14",
+        "cuttingDiameterMm": 2,
+        "shankDiameterMm": 3,
+        "fluteLengthMm": 8,
+        "overallLengthMm": 38,
+        "fluteCount": 2
+      }
+    }
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/garr-45037-envelope.brep",
+    "collision": "assets/procedural/cutter/garr-45037-envelope.brep"
+  },
+  "geometryStatus": "available"
+}

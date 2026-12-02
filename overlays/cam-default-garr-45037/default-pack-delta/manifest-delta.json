@@ -1,0 +1,37 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.6",
+    "archiveSha256": "2d21f9980760e1733c721f0dce04314c7e8e35c9e1fb5080164250f12d093e63"
+  },
+  "resources": [
+    {
+      "code": "REF-GARR-45037",
+      "kind": "cutter",
+      "definition": "definitions/cutter/garr-45037.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/garr-45037.json",
+      "byteSize": 1431,
+      "sha256": "e924a9c5dc04e532b92a0e82bad303553621d211cf6a34cf0638a6ca08179867",
+      "source": "Independently authored using the published GARR 820MA dimensions",
+      "license": "licenses/garr-45037-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/garr-45037-envelope.brep",
+      "byteSize": 2042,
+      "sha256": "80a9f6e6e7d9c4cc2b47e4fff168ca6dcf5ebdfd611a9b70edd56bbe9b59ad3a",
+      "source": "Independently authored using the published GARR 820MA dimensions",
+      "license": "licenses/garr-45037-source-notes.md"
+    },
+    {
+      "path": "licenses/garr-45037-source-notes.md",
+      "byteSize": 916,
+      "sha256": "b2bdb1afcebfc49b488c36e9406000c6cbfbf53d210beb6d21b9ae73c80b8783",
+      "source": "https://www.garrtool.com/wp-content/uploads/2018/11/END_MILLS.pdf#page=14",
+      "license": "Apache-2.0"
+    }
+  ]
+}
