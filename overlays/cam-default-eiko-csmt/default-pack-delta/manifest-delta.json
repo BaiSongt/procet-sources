@@ -1,0 +1,41 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.7",
+    "archiveSha256": "25c536188a7c9b499379acfec3f7b386148766531ad5ea0a6e02740677be8e59"
+  },
+  "target": {
+    "version": "0.2.8",
+    "minProcetVersion": "0.7.59"
+  },
+  "resources": [
+    {
+      "code": "REF-EIKO-CSMT-D2P5-W0P5",
+      "kind": "cutter",
+      "definition": "definitions/cutter/eiko-csmt-d2p5-w0p5.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/eiko-csmt-d2p5-w0p5.json",
+      "byteSize": 1216,
+      "sha256": "32ec12f2b6ff93c87d666c4cd83cb8a9348a4ef6999236fca6f9e22e4590e6f1",
+      "source": "Independently authored from the EIKOSHA CSMT catalog dimensions",
+      "license": "licenses/eiko-csmt-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/eiko-csmt-d2p5-w0p5-envelope.brep",
+      "byteSize": 3029,
+      "sha256": "7d399ae1c49e228cd9076206fcd4f6c38ecd607028e1e7d1932b8d11c24966c8",
+      "source": "Independently authored from the EIKOSHA CSMT catalog dimensions",
+      "license": "licenses/eiko-csmt-source-notes.md"
+    },
+    {
+      "path": "licenses/eiko-csmt-source-notes.md",
+      "byteSize": 727,
+      "sha256": "84dc607cdb0302e76572c432afde1e979eaf0728683cad933d769b17770cdad2",
+      "source": "https://www.ymkt.co.jp/pdf/EIKO-CATALOG-202100.pdf#page=191",
+      "license": "Apache-2.0"
+    }
+  ]
+}

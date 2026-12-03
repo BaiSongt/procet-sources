@@ -1,4 +1,4 @@
-"""Build cam-default 0.2.7 from the exact released 0.2.6 baseline."""
+"""Build a default resource pack from a pinned archive and one source overlay."""
 
 import argparse
 import hashlib
@@ -9,9 +9,6 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
 DELTA = ROOT / "default-pack-delta"
-BASE_SHA256 = "2d21f9980760e1733c721f0dce04314c7e8e35c9e1fb5080164250f12d093e63"
-VERSION = "0.2.7"
-MIN_PROCET_VERSION = "0.7.59"
 
 
 def digest(data):
@@ -34,24 +31,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("default_zip", type=Path)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--overlay", type=Path, default=DELTA, help="Directory containing manifest-delta.json")
     args = parser.parse_args()
-    if digest(args.default_zip.read_bytes()) != BASE_SHA256:
-        raise ValueError("Expected the pinned cam-default-0.2.6.zip")
-    delta = json.loads((DELTA / "manifest-delta.json").read_bytes())
-    if delta["base"] != {"id": "cam-default", "version": "0.2.6", "archiveSha256": BASE_SHA256}:
-        raise ValueError("The overlay was authored for a different base archive")
+    delta = json.loads((args.overlay / "manifest-delta.json").read_bytes())
+    pin = delta["base"]
+    target = delta["target"]
+    if pin["id"] != "cam-default" or digest(args.default_zip.read_bytes()) != pin["archiveSha256"]:
+        raise ValueError(f"Expected the pinned cam-default-{pin['version']}.zip")
     args.out.mkdir(parents=True, exist_ok=True)
-    output = args.out / f"cam-default-{VERSION}.zip"
+    output = args.out / f"cam-default-{target['version']}.zip"
+    if output.resolve() == args.default_zip.resolve():
+        raise ValueError("The resource overlay cannot overwrite its input archive")
     with ZipFile(args.default_zip) as source:
         base = json.loads(source.read("manifest.json"))
         if (base["id"], base["version"], base["status"], base["dependencies"]) != (
-            "cam-default", "0.2.6", "released", [],
+            pin["id"], pin["version"], "released", [],
         ):
             raise ValueError("Unexpected base manifest identity")
         manifest = {
             **base,
-            "version": VERSION,
-            "compatibility": {**base["compatibility"], "minProcetVersion": MIN_PROCET_VERSION},
+            "version": target["version"],
+            "compatibility": {**base["compatibility"], "minProcetVersion": target["minProcetVersion"]},
             "resources": [*base["resources"], *delta["resources"]],
             "files": [*base["files"], *delta["files"]],
         }
@@ -65,7 +65,7 @@ def main():
             for file in base["files"]:
                 record(candidate, file["path"], verified(source.read(file["path"]), file))
             for file in delta["files"]:
-                record(candidate, file["path"], verified((DELTA / file["path"]).read_bytes(), file))
+                record(candidate, file["path"], verified((args.overlay / file["path"]).read_bytes(), file))
 
     with ZipFile(output) as archive:
         if archive.testzip() is not None or len(archive.namelist()) != len(manifest["files"]) + 1:
@@ -78,7 +78,7 @@ def main():
     output.with_suffix(".zip.sha256").write_text(f"{pin}  {output.name}\n", encoding="ascii")
     print(json.dumps({
         "packId": base["id"],
-        "minProcetVersion": MIN_PROCET_VERSION,
+        "minProcetVersion": target["minProcetVersion"],
         "oldResources": len(base["resources"]),
         "newResources": len(manifest["resources"]),
         "unchangedPayloads": len(base["files"]),

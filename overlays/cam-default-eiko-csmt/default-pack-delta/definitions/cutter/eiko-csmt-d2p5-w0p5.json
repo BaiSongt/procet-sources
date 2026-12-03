@@ -1,0 +1,36 @@
+{
+  "code": "REF-EIKO-CSMT-D2P5-W0P5",
+  "kind": "cutter",
+  "name": "EIKOSHA CSMT Ø2.5 × 0.5 微型 T 槽刀（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "t_slot_cutter",
+      "neck_diameter_mm": 1.25,
+      "neck_length_mm": 3.5,
+      "cutting_width_mm": 0.5,
+      "corner_radius_mm": 0
+    },
+    "cuttingDiameterMm": 2.5,
+    "shankDiameterMm": 4,
+    "overallLengthMm": 40,
+    "fluteLengthMm": 0.5,
+    "shoulderLengthMm": 4,
+    "fluteCount": 4,
+    "performance": {
+      "substrate": "solid_carbide",
+      "coating": "unknown",
+      "helixAngleDeg": 0,
+      "coolantThrough": false,
+      "applicationMaterials": [],
+      "dataSource": "EIKOSHA CSMT 目录第 160 页 Ø2.5 × 0.5 名义尺寸"
+    },
+    "notes": "自建三段回转包络和名义方刃，肩长按盘厚加名义颈长。磨削、肩部锥度与公差留待核验实物及装机包络。无切削参数预设。"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/eiko-csmt-d2p5-w0p5-envelope.brep",
+    "collision": "assets/procedural/cutter/eiko-csmt-d2p5-w0p5-envelope.brep"
+  },
+  "geometryStatus": "available"
+}

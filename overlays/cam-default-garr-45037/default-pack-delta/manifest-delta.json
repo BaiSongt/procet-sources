@@ -4,6 +4,10 @@
     "version": "0.2.6",
     "archiveSha256": "2d21f9980760e1733c721f0dce04314c7e8e35c9e1fb5080164250f12d093e63"
   },
+  "target": {
+    "version": "0.2.7",
+    "minProcetVersion": "0.7.59"
+  },
   "resources": [
     {
       "code": "REF-GARR-45037",
