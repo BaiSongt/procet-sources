@@ -1,0 +1,41 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.10",
+    "archiveSha256": "ee4b11ebf5d4878647c1a29b1ea802e671ecb1cd381eec37469a4923be70e88e"
+  },
+  "target": {
+    "version": "0.2.11",
+    "minProcetVersion": "0.7.69"
+  },
+  "resources": [
+    {
+      "code": "REF-OSG-3330700",
+      "kind": "cutter",
+      "definition": "definitions/cutter/osg-adf-2d-3330700.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/osg-adf-2d-3330700.json",
+      "byteSize": 873,
+      "sha256": "7935a28af52aa1900fdecb294d3278a586649fc9b37a885a7beda1655a854dfc",
+      "source": "Independently authored from the OSG 3330700 catalog dimensions",
+      "license": "licenses/osg-adf-2d-3330700-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-adf-2d-3330700-nominal.brep",
+      "byteSize": 3131,
+      "sha256": "9cbcd97d5e714492ff8b5a96ba9ac0a50b0a9bbb12932001d4457cc6276feaba",
+      "source": "Independently authored from the OSG 3330700 catalog dimensions",
+      "license": "licenses/osg-adf-2d-3330700-source-notes.md"
+    },
+    {
+      "path": "licenses/osg-adf-2d-3330700-source-notes.md",
+      "byteSize": 729,
+      "sha256": "fa6af6468900ce4dcc80304cf041730086bd12c2f567e8bd97bd4f7db0cec1b9",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/n_114.pdf#page=21",
+      "license": "Apache-2.0"
+    }
+  ]
+}

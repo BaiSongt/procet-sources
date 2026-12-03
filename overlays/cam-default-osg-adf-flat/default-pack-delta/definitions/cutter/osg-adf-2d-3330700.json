@@ -1,0 +1,25 @@
+{
+  "code": "REF-OSG-3330700",
+  "kind": "cutter",
+  "name": "OSG ADF-2D 3330700 Ø7 平底钻（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "drill",
+      "point_angle_rad": 3.141592653589793
+    },
+    "cuttingDiameterMm": 7,
+    "shankDiameterMm": 6,
+    "overallLengthMm": 70,
+    "fluteLengthMm": 30,
+    "shoulderLengthMm": 32,
+    "fluteCount": 2,
+    "notes": "OSG ADF-2D 型号 3330700，硬质合金、EgiAs 涂层，名义 180° 平底。可用切深按原厂 2D 系列边界和现场装配复核。自建回转包络，肩部按 2 mm 线性过渡。"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/osg-adf-2d-3330700-nominal.brep",
+    "collision": "assets/procedural/cutter/osg-adf-2d-3330700-nominal.brep"
+  },
+  "geometryStatus": "available"
+}
