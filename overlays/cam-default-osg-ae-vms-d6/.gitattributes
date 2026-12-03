@@ -1,0 +1,3 @@
+default-pack-delta/**/*.brep binary
+default-pack-delta/**/*.json text eol=lf
+default-pack-delta/**/*.md text eol=lf

@@ -1,0 +1,67 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.11",
+    "archiveSha256": "d7a7113c2c34998abaa69790bb86f543cbec01d2b4dad7f938a233d0d25c0485"
+  },
+  "target": {
+    "version": "0.2.12",
+    "minProcetVersion": "0.7.69"
+  },
+  "resources": [
+    {
+      "code": "REF-OSG-8555860",
+      "kind": "cutter",
+      "definition": "definitions/cutter/osg-8555860.json"
+    },
+    {
+      "code": "REF-A-OSG-8555860-D6-BT40",
+      "kind": "tool_assembly",
+      "definition": "definitions/tool_assembly/ref-a-osg-8555860-d6-bt40.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/osg-8555860.json",
+      "byteSize": 933,
+      "sha256": "1bbb4b58e72a7adcb8b8835137cba04a56b443021736b5feeb951aa8b57e78a9",
+      "source": "Independently authored from OSG AE-VMS EDP 8555860 catalog dimensions",
+      "license": "licenses/osg-8555860-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-8555860-envelope.brep",
+      "byteSize": 1636,
+      "sha256": "f6f1ad6cbe18763f12cf60c324937d904ef85bb1ceeb26721ae1e2ae0491eb4b",
+      "source": "Independently authored nominal envelope from OSG AE-VMS EDP 8555860 dimensions",
+      "license": "licenses/osg-8555860-source-notes.md"
+    },
+    {
+      "path": "definitions/tool_assembly/ref-a-osg-8555860-d6-bt40.json",
+      "byteSize": 1271,
+      "sha256": "56dd113a1368cc67de671d00758464eaf49a2f2ebfb54c56aa4838eb688df93b",
+      "source": "Independently authored reference fit using existing Procet BT40 D6 A80 shrink-fit holder",
+      "license": "licenses/osg-8555860-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/tool_assembly/ref-a-osg-8555860-d6-bt40-envelope.brep",
+      "byteSize": 5667,
+      "sha256": "032b3fef3c93281a376b8ab4f1a10462560a8a5389c59fb5203d36dc1ca06ed6",
+      "source": "Independently authored nominal cutter fused with existing Procet BT40 D6 A80 shrink-fit envelope",
+      "license": "licenses/osg-8555860-source-notes.md"
+    },
+    {
+      "path": "assets/previews/tool_assembly/ref-a-osg-8555860-d6-bt40.json",
+      "byteSize": 195,
+      "sha256": "07597d6dac5aafa28e3b11bb5a22ba3799ffcf3f730ad057974a1d9f13a409b4",
+      "source": "Reference assembly display uses the same authored envelope as collision",
+      "license": "licenses/osg-8555860-source-notes.md"
+    },
+    {
+      "path": "licenses/osg-8555860-source-notes.md",
+      "byteSize": 1583,
+      "sha256": "2dd29388e031429ba801d4a73c6f0e309b764280a4a45e2eb0bff7236a8694f1",
+      "source": "https://osgcanada.com/8555860/",
+      "license": "Apache-2.0"
+    }
+  ]
+}

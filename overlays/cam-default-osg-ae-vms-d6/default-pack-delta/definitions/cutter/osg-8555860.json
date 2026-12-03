@@ -1,0 +1,24 @@
+{
+  "code": "REF-OSG-8555860",
+  "kind": "cutter",
+  "name": "OSG AE-VMS 8555860 Ø6 平底立铣刀（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "flat_end_mill"
+    },
+    "cuttingDiameterMm": 6,
+    "shankDiameterMm": 6,
+    "overallLengthMm": 60,
+    "fluteLengthMm": 13,
+    "shoulderLengthMm": 13,
+    "fluteCount": 4,
+    "notes": "OSG AE-VMS EDP 8555860 目录标示可轴心切削、硬质合金、DUARISE 涂层、37–40° 变螺旋、无内冷孔。原厂出处 https://osgcanada.com/8555860/ 。刀肩位置以名义刃长建模，自建 Ø6 回转包络。实际装夹、切入方式和切削参数须按工步审批。"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/osg-8555860-envelope.brep",
+    "collision": "assets/procedural/cutter/osg-8555860-envelope.brep"
+  },
+  "geometryStatus": "available"
+}

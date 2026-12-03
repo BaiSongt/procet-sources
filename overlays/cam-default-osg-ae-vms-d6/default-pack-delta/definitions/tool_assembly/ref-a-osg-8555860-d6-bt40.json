@@ -1,0 +1,40 @@
+{
+  "code": "REF-A-OSG-8555860-D6-BT40",
+  "kind": "tool_assembly",
+  "name": "OSG AE-VMS Ø6 / BT40 A80 热缩组件（工程参考）",
+  "parameters": {
+    "cutterStickoutMm": 25,
+    "gaugeLengthMm": 105,
+    "assemblyFrame": {
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "zAxis": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "xAxis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "notes": "参考配对为 Ø6 柄、Ø6 热缩夹持与 BT40 接口。刀柄鼻端为 Z=0，刀尖 Z=−25 mm，量规面 Z=80 mm。25 mm 伸出、35 mm 名义插入和 105 mm 量规长度都是工程参考，项目使用须核验实装。"
+  },
+  "dependencyCodes": {
+    "cutter": "REF-OSG-8555860",
+    "holder": "TCAT-H-BT40-SHRINK-FIT-D6-6-A80"
+  },
+  "holderSpindleInterface": "bt40",
+  "sourceNote": "OSG AE-VMS 8555860 目录尺寸与 Procet 既有 BT40 Ø6 A80 热缩参考刀柄。",
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/tool_assembly/ref-a-osg-8555860-d6-bt40-envelope.brep",
+    "collision": "assets/procedural/tool_assembly/ref-a-osg-8555860-d6-bt40-envelope.brep"
+  },
+  "geometryStatus": "available"
+}
