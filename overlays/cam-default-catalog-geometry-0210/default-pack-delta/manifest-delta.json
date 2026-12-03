@@ -1,0 +1,67 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.7",
+    "archiveSha256": "25c536188a7c9b499379acfec3f7b386148766531ad5ea0a6e02740677be8e59"
+  },
+  "target": {
+    "version": "0.2.10",
+    "minProcetVersion": "0.7.59"
+  },
+  "resources": [
+    {
+      "code": "REF-EIKO-CSMT-D2P5-W0P5",
+      "kind": "cutter",
+      "definition": "definitions/cutter/eiko-csmt-d2p5-w0p5.json"
+    },
+    {
+      "code": "REF-OSG-8555840",
+      "kind": "cutter",
+      "definition": "definitions/cutter/osg-8555840.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/eiko-csmt-d2p5-w0p5.json",
+      "byteSize": 1005,
+      "sha256": "4aef6214f1f508c5019722843c13f1b8d7f60b90d2989984ca4d4afcd659e9a1",
+      "source": "Independently authored from the EIKOSHA CSMT catalog dimensions",
+      "license": "licenses/eiko-csmt-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/eiko-csmt-d2p5-w0p5-envelope.brep",
+      "byteSize": 3029,
+      "sha256": "7d399ae1c49e228cd9076206fcd4f6c38ecd607028e1e7d1932b8d11c24966c8",
+      "source": "Independently authored from the EIKOSHA CSMT catalog dimensions",
+      "license": "licenses/eiko-csmt-source-notes.md"
+    },
+    {
+      "path": "licenses/eiko-csmt-source-notes.md",
+      "byteSize": 571,
+      "sha256": "88a106c77aa91b5f3efeb2938dd2d5d6f9f5724a7ee9b489c63e8c1ca60d6b5d",
+      "source": "https://www.eiko-sha.co.jp/wp-content/uploads/2023/10/EIKO-Catalog-Vol.-7-191-1.pdf#page=1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "definitions/cutter/osg-8555840.json",
+      "byteSize": 824,
+      "sha256": "fb9ff6328aacf7c11aa8a46c492be085f7e2f9689e1a37e2e4e0afdb159a830a",
+      "source": "Independently authored from the OSG 8205 catalog dimensions",
+      "license": "licenses/osg-8555840-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-8555840-envelope.brep",
+      "byteSize": 2037,
+      "sha256": "3ba22a71936560dd205af6c217e178bf31f7c19c807a44df26d688c486e4c107",
+      "source": "Independently authored from the OSG 8205 catalog dimensions",
+      "license": "licenses/osg-8555840-source-notes.md"
+    },
+    {
+      "path": "licenses/osg-8555840-source-notes.md",
+      "byteSize": 519,
+      "sha256": "a63815d88106863089899e1d3997ea01fc56663fc7f7e633e2bc9383438ff9bc",
+      "source": "https://osgtool.com/content/literature/8002024CA/List%208205%20-%20A%20BRAND%20AE-VMS.pdf#page=1",
+      "license": "Apache-2.0"
+    }
+  ]
+}
