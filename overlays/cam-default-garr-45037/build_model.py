@@ -1,4 +1,4 @@
-"""Author and independently check a GARR 45037 nominal CAD envelope."""
+"""Build and check a flat end mill's two-cylinder nominal envelope."""
 
 import argparse
 import json
@@ -41,8 +41,9 @@ def verify(shape, cutting_radius, shank_radius, flute_length, length):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--definition", type=Path, default=DELTA / "definitions/cutter/garr-45037.json")
     args = parser.parse_args()
-    definition = json.loads((DELTA / "definitions/cutter/garr-45037.json").read_bytes())
+    definition = json.loads(args.definition.read_bytes())
     dimensions = definition["parameters"]
     cutting_radius = dimensions["cuttingDiameterMm"] / 2
     shank_radius = dimensions["shankDiameterMm"] / 2
@@ -56,7 +57,7 @@ def main():
     cq.exporters.export(shape, str(output))
     brep = cq.importers.importBrep(str(output)).val()
     checks = verify(brep, cutting_radius, shank_radius, flute_length, length)
-    step_path = args.out / "garr-45037-nominal-envelope.step"
+    step_path = args.out / f"{args.definition.stem}-nominal-envelope.step"
     cq.exporters.export(shape, str(step_path))
     step = cq.importers.importStep(str(step_path)).val()
     verify(step, cutting_radius, shank_radius, flute_length, length)

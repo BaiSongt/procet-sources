@@ -1,0 +1,31 @@
+{
+  "code": "REF-OSG-8555840",
+  "kind": "cutter",
+  "name": "OSG AE-VMS 8555840 Ø4 长刃平底立铣刀（工程参考）",
+  "parameters": {
+    "shape": {
+      "kind": "flat_end_mill"
+    },
+    "cuttingDiameterMm": 4,
+    "shankDiameterMm": 6,
+    "overallLengthMm": 60,
+    "fluteLengthMm": 11,
+    "shoulderLengthMm": 11,
+    "fluteCount": 4,
+    "performance": {
+      "substrate": "solid_carbide",
+      "coating": "unknown",
+      "coolantThrough": false,
+      "applicationMaterials": [],
+      "dataSource": "OSG List 8205，AE-VMS EDP 8555840"
+    },
+    "notes": "制造商目录标称 DUARISE 涂层和 37°–40° 螺旋角。自建两段包络，肩长近似为刃长。请按实际刀具、接口和安装复核工步扫掠与工艺参数。"
+  },
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/osg-8555840-envelope.brep",
+    "collision": "assets/procedural/cutter/osg-8555840-envelope.brep"
+  },
+  "geometryStatus": "available"
+}

@@ -1,0 +1,41 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.8",
+    "archiveSha256": "4db4da568d4a9488e6aa4028e250b2fd0247cd7f144ec989132a9e9fce5e2248"
+  },
+  "target": {
+    "version": "0.2.9",
+    "minProcetVersion": "0.7.59"
+  },
+  "resources": [
+    {
+      "code": "REF-OSG-8555840",
+      "kind": "cutter",
+      "definition": "definitions/cutter/osg-8555840.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "definitions/cutter/osg-8555840.json",
+      "byteSize": 1040,
+      "sha256": "241a9a5b25198be87ada241c18b492621d6a50f7efc7d9f9c08a90e54fa9017b",
+      "source": "Independently authored from the OSG 8205 catalog dimensions",
+      "license": "licenses/osg-8555840-source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/osg-8555840-envelope.brep",
+      "byteSize": 2037,
+      "sha256": "3ba22a71936560dd205af6c217e178bf31f7c19c807a44df26d688c486e4c107",
+      "source": "Independently authored from the OSG 8205 catalog dimensions",
+      "license": "licenses/osg-8555840-source-notes.md"
+    },
+    {
+      "path": "licenses/osg-8555840-source-notes.md",
+      "byteSize": 622,
+      "sha256": "93c72de153f1430e843bb95132d085d8caaba0ee3b191c93f0c99d7a2ca8dfa1",
+      "source": "https://osgtool.com/content/literature/8002024CA/List%208205%20-%20A%20BRAND%20AE-VMS.pdf#page=1",
+      "license": "Apache-2.0"
+    }
+  ]
+}
