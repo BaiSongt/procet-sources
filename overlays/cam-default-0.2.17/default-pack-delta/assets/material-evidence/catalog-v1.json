@@ -1,0 +1,920 @@
+{
+  "schema": "procet.cutter-material-reference-catalog/1",
+  "materials": [
+    "AL2024-T3",
+    "AL2024-T351",
+    "AL6061-T6",
+    "AL7075-T6",
+    "AL7075-T651",
+    "AISI-304",
+    "AISI-316L",
+    "AISI-4140",
+    "EN-GJL-250",
+    "TI-6AL-4V",
+    "INCONEL-718"
+  ],
+  "cutters": {
+    "BOOT-BORE-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-BORE-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-BORE-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-DRILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-DRILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-DRILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-EM-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-EM-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-EM-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-REAM-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-REAM-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-REAM-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-THR-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-THR-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "BOOT-THR-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "EX-EM-D2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "EX-EM-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-BALL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-BALL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-BULL-D10-R1": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-BULL-D12-R2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-C-DURA-1K333-D4": {
+      "model": "Sandvik CoroMill Dura 1K333-0400-XA 1730",
+      "modelSource": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=6",
+      "references": [
+        {
+          "materialIds": [
+            "AL2024-T3",
+            "AL2024-T351",
+            "AL6061-T6",
+            "AL7075-T6",
+            "AL7075-T651"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "N1.2.Z.AG 变形／时效铝合金组。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        },
+        {
+          "materialIds": [
+            "AISI-304",
+            "AISI-316L"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "M1.0.Z.AQ 奥氏体不锈钢组。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        },
+        {
+          "materialIds": [
+            "AISI-4140"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "P2.2.Z.AN 低合金钢组，表中为退火条件。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        },
+        {
+          "materialIds": [
+            "EN-GJL-250"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "K2.1.C.UT 灰铸铁组。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        },
+        {
+          "materialIds": [
+            "INCONEL-718"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "S2.0.Z.AG 镍基耐热合金组。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        },
+        {
+          "materialIds": [
+            "TI-6AL-4V"
+          ],
+          "scope": "material_group",
+          "source": "https://go.sandvik.coromant.com/rs/804-BTR-348/images/CM-102J_R3%28CoroMill_Dura%29.pdf?version=0#page=20",
+          "condition": "S4.2.Z.AN 钛合金组。厂家通用切削表用于核对材料分组和硬度，参数需按准确牌号、热处理、刀具及工况确认。",
+          "parameters": []
+        }
+      ]
+    },
+    "REF-C-OSG-7740600": {
+      "model": "OSG HYP-ALDO-5D 7740600",
+      "modelSource": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+      "references": [
+        {
+          "materialIds": [
+            "AL6061-T6",
+            "AL7075-T6",
+            "AL7075-T651",
+            "AL2024-T3",
+            "AL2024-T351"
+          ],
+          "scope": "alloy_family",
+          "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=12",
+          "condition": "厂家变形铝表以 A7075、A2024、A5052 为例，未单列 6061-T6。Ø6 起点 6,100 rpm、0.12 mm/rev（732 mm/min），5×D 为参考钻深，使用水溶性冷却。6061-T6 需核对材料和装机条件。",
+          "parameters": [
+            {
+              "operation": "drilling",
+              "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=12",
+              "spindleRpm": 6100,
+              "cutFeedMmMin": 732,
+              "axialDepthMm": 30,
+              "radialEngagementMm": 0
+            }
+          ]
+        }
+      ]
+    },
+    "REF-C-OSG-8557341": {
+      "model": "OSG AE-TL-N 8557341",
+      "modelSource": "https://osgtool.com/content/literature/8002024CA/List%208730%20-%20A%20BRAND%20AE-TL-N.pdf",
+      "references": [
+        {
+          "materialIds": [
+            "AL6061-T6",
+            "AL7075-T6",
+            "AL7075-T651"
+          ],
+          "scope": "alloy_family",
+          "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf",
+          "condition": "厂家表列 A6061 和 A7075，未注明 T6/T651。参考值适用于对应刃长档和水溶性冷却，需按机床、夹持和实际料态核对。",
+          "parameters": [
+            {
+              "operation": "slotting",
+              "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf#page=1",
+              "spindleRpm": 25000,
+              "cutFeedMmMin": 2100.58,
+              "axialDepthMm": 4,
+              "radialEngagementMm": 4
+            },
+            {
+              "operation": "side_milling",
+              "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf#page=2",
+              "spindleRpm": 25000,
+              "cutFeedMmMin": 2611.12,
+              "axialDepthMm": 12,
+              "radialEngagementMm": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    "REF-C-OSG-8557345": {
+      "model": "OSG AE-TL-N 8557345",
+      "modelSource": "https://osgtool.com/content/literature/8002024CA/List%208730%20-%20A%20BRAND%20AE-TL-N.pdf",
+      "references": [
+        {
+          "materialIds": [
+            "AL6061-T6",
+            "AL7075-T6",
+            "AL7075-T651"
+          ],
+          "scope": "alloy_family",
+          "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf",
+          "condition": "厂家表列 A6061 和 A7075，未注明 T6/T651。参考值适用于对应刃长档和水溶性冷却，需按机床、夹持和实际料态核对。",
+          "parameters": [
+            {
+              "operation": "slotting",
+              "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf#page=1",
+              "spindleRpm": 11600,
+              "cutFeedMmMin": 2435.86,
+              "axialDepthMm": 10,
+              "radialEngagementMm": 10
+            },
+            {
+              "operation": "side_milling",
+              "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf#page=2",
+              "spindleRpm": 16500,
+              "cutFeedMmMin": 4305.3,
+              "axialDepthMm": 30,
+              "radialEngagementMm": 1
+            }
+          ]
+        }
+      ]
+    },
+    "REF-C-OSG-8557350": {
+      "model": "OSG AE-TL-N 8557350",
+      "modelSource": "https://osgtool.com/content/literature/8002024CA/List%208730%20-%20A%20BRAND%20AE-TL-N.pdf",
+      "references": [
+        {
+          "materialIds": [
+            "AL6061-T6",
+            "AL7075-T6",
+            "AL7075-T651"
+          ],
+          "scope": "alloy_family",
+          "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf",
+          "condition": "厂家表列 A6061 和 A7075，未注明 T6/T651。参考值适用于对应刃长档和水溶性冷却，需按机床、夹持和实际料态核对。",
+          "parameters": [
+            {
+              "operation": "side_milling",
+              "source": "https://osgcanada.com/content/literature/800339CA-V7/Tech%20pg.%20List%20%28s%29-%208630_8730_8631_8671.pdf#page=4",
+              "spindleRpm": 25000,
+              "cutFeedMmMin": 2024.38,
+              "axialDepthMm": 15,
+              "radialEngagementMm": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    "REF-CHAMFER-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "REF-CHAMFER-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D1": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BALL-END-MILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D32": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BORING-BAR-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-BULL-NOSE-END-MILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-CHAMFER-MILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DOVETAIL-CUTTER-D32": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D10P2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D6P8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-DRILL-D8P5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D100": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D32": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D40": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D50": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D63": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FACE-MILL-D80": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D1": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D2": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-FLAT-END-MILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-REAMER-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-SPOT-DRILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D18": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D20": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D32": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-T-SLOT-CUTTER-D40": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-TAP-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D12": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D3": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D4": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D5": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D6": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-THREAD-MILL-D8": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D10": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D13": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D16": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D19": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D22": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D25": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D28": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TCAT-C-WOODRUFF-CUTTER-D32": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TURN-INSERT-CNMG120408": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    },
+    "TURN-INSERT-DNMG150604": {
+      "model": null,
+      "modelSource": null,
+      "references": []
+    }
+  }
+}

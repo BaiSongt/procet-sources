@@ -1,0 +1,29 @@
+{
+  "schema": "procet.cutter-material-evidence/1",
+  "cutter": {
+    "code": "REF-C-OSG-7740600",
+    "revisionId": "osg-hyp-aldo-7740600"
+  },
+  "rows": [
+    {
+      "id": "osg-hyp-aldo-7740600",
+      "cutterRevisionId": "osg-hyp-aldo-7740600",
+      "materialId": "AL6061-T6",
+      "status": "compatible",
+      "evidenceRef": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=12",
+      "approvedBy": "",
+      "approvedAt": "",
+      "createdAt": "",
+      "reason": "厂家变形铝表以 A7075、A2024、A5052 为例，未单列 6061-T6。Ø6 起点 6,100 rpm、0.12 mm/rev（732 mm/min），5×D 为参考钻深，使用水溶性冷却。6061-T6 需核对材料和装机条件。"
+    }
+  ],
+  "cuttingPresetReference": {
+    "operation": "drilling",
+    "spindleRpm": 6100,
+    "cuttingFeedMmPerMin": 732,
+    "feedPerRevolutionMm": 0.12,
+    "maxAxialDepthMm": 30,
+    "sourceUrl": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=12",
+    "notes": "厂家变形铝表以 A7075、A2024、A5052 为例，未单列 6061-T6。Ø6 起点 6,100 rpm、0.12 mm/rev（732 mm/min），5×D 为参考钻深，使用水溶性冷却。6061-T6 需核对材料和装机条件。"
+  }
+}

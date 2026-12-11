@@ -1,0 +1,30 @@
+{
+  "code": "REF-C-OSG-7740600",
+  "kind": "cutter",
+  "name": "OSG HYP-ALDO-5D 7740600 Ø6 内冷钻头",
+  "parameters": {
+    "shape": {
+      "kind": "drill",
+      "point_angle_rad": 2.2689280275926285
+    },
+    "cuttingDiameterMm": 6,
+    "shankDiameterMm": 6,
+    "overallLengthMm": 82,
+    "fluteLengthMm": 44,
+    "shoulderLengthMm": 44,
+    "fluteCount": 2,
+    "notes": "OSG HYP-ALDO-5D。硬质合金、内冷、130° 钻尖。目录溝长 44 mm，参考钻深为 5×D；出刃长度与实际孔深分开。"
+  },
+  "source": {
+    "url": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+    "catalogPartNumber": "7740600"
+  },
+  "geometryStatus": "available",
+  "materialEvidenceReference": "assets/material-evidence/ref-c-osg-7740600.json",
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/cutter/ref-c-osg-7740600.brep",
+    "collision": "assets/procedural/cutter/ref-c-osg-7740600.brep"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.14",
+    "archiveSha256": "5d4181c193471e4ba713fb6c334446ab98571499095cc5af6c91b411a3232696"
+  },
+  "target": {
+    "version": "0.2.17",
+    "compatibility": {
+      "minProcetVersion": "0.7.81"
+    },
+    "manifestSha256": "2c3880f568ad7aa5a1ab5caea007586da17fcb90bc326fb6aa0072739f708de1"
+  },
+  "resources": [
+    {
+      "code": "REF-C-OSG-7740600",
+      "kind": "cutter",
+      "definition": "definitions/cutter/ref-c-osg-7740600.json"
+    },
+    {
+      "code": "REF-A-OSG-7740600-BT40",
+      "kind": "tool_assembly",
+      "definition": "definitions/tool_assembly/ref-a-osg-7740600-bt40.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/material-evidence/catalog-v1.json",
+      "byteSize": 23927,
+      "sha256": "f5c86050e823453060541d210f45960dfc6b8515ae707befda999637dd917ad7",
+      "source": "OSG and Sandvik Coromant source URLs per catalog row",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "definitions/cutter/ref-c-osg-7740600.json",
+      "byteSize": 1001,
+      "sha256": "16a7bd9caae598274033ff6b160f04e957f7ae265aeac0b41803b02aae4fdec5",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "definitions/tool_assembly/ref-a-osg-7740600-bt40.json",
+      "byteSize": 997,
+      "sha256": "f4caed3e601e9d69c1074404804e86913f4799f7afe3085238bde3e1de77dbc4",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/procedural/cutter/ref-c-osg-7740600.brep",
+      "byteSize": 1736,
+      "sha256": "c6bc72af3fbf47ff9bade4f6178b882534c8b10500d435c47984d3f44f13e52f",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/procedural/tool_assembly/ref-a-osg-7740600-bt40.brep",
+      "byteSize": 4735,
+      "sha256": "041bc1b2ea99fe5e76c64217d4fc02a2bfa53b8c431038bd22533b0ef54e339e",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=6",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/material-evidence/ref-c-osg-7740600.json",
+      "byteSize": 1199,
+      "sha256": "512e225ec8dbec4bf8ff807d270375287fd6c2a66c2db14ca61f1a4b0fb73d54",
+      "source": "https://www.osg.co.jp/media_dl/flier/file/h_34.pdf#page=12",
+      "license": "licenses/source-notes.md"
+    }
+  ]
+}

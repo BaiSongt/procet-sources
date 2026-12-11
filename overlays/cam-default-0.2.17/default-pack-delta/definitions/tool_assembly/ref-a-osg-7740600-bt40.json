@@ -1,0 +1,39 @@
+{
+  "code": "REF-A-OSG-7740600-BT40",
+  "kind": "tool_assembly",
+  "name": "OSG 7740600 Ø6 / BT40",
+  "parameters": {
+    "assemblyFrame": {
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "xAxis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "zAxis": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    },
+    "cutterStickoutMm": 55,
+    "gaugeLengthMm": 135,
+    "notes": "按厂家刀具尺寸建立的 BT40 ER 工程装配。伸出 55 mm，夹持长度 27 mm，刀具以名义外形建模。"
+  },
+  "dependencyCodes": {
+    "cutter": "REF-C-OSG-7740600",
+    "holder": "TCAT-H-BT40-COLLET-D1-10-A80"
+  },
+  "holderSpindleInterface": "bt40",
+  "geometry": {
+    "fidelity": "procedural_proxy",
+    "registrationStatus": "not_required",
+    "display": "assets/procedural/tool_assembly/ref-a-osg-7740600-bt40.brep",
+    "collision": "assets/procedural/tool_assembly/ref-a-osg-7740600-bt40.brep"
+  },
+  "geometryStatus": "available"
+}

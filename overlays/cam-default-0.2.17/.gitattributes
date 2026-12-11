@@ -1,0 +1,2 @@
+default-pack-delta/** -text
+*.brep binary
