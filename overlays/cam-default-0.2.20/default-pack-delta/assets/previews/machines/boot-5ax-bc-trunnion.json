@@ -1,0 +1,134 @@
+{
+  "parts": [
+    {
+      "path": "assets/machines/bc-trunnion/Base_Bed.step",
+      "name": "床身、立柱与摇篮支座",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#1e2530"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Y_Rails.step",
+      "name": "Y 轴导轨",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_Y_Saddle.step",
+      "name": "Y 轴滑座",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#2c3545"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/X_Rail.step",
+      "name": "X 轴导轨",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_X_Bridge.step",
+      "name": "X 轴滑台",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#2c3545"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Z_Rails.step",
+      "name": "Z 轴导轨",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#cbd5e1"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_Z_Head.step",
+      "name": "Z 轴主轴箱",
+      "translationMm": [
+        0,
+        0,
+        610
+      ],
+      "color": "#e2e8f0"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Head_Cap.step",
+      "name": "主轴箱饰带",
+      "translationMm": [
+        0,
+        0,
+        610
+      ],
+      "color": "#dc2626"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/ToolMount.step",
+      "name": "BT40 主轴鼻端",
+      "translationMm": [
+        0,
+        0,
+        610
+      ],
+      "color": "#94a3b8"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_B_Trunnion.step",
+      "name": "B 轴摇篮",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#1e2530"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/B_Pins.step",
+      "name": "摇篮耳轴",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#94a3b8"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_C_Platter.step",
+      "name": "C 轴 Ø500 转台与工件安装面",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#94a3b8"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Platter_Marks.step",
+      "name": "转台角度刻线",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#dc2626"
+    }
+  ]
+}

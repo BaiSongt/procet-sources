@@ -1,0 +1,128 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.17",
+    "manifestSha256": "2c3880f568ad7aa5a1ab5caea007586da17fcb90bc326fb6aa0072739f708de1"
+  },
+  "target": {
+    "version": "0.2.20",
+    "compatibility": {
+      "minProcetVersion": "0.7.81"
+    },
+    "manifestSha256": "2ea360de94f7fb6f6e322bf748844b862994d6a1542a41a848e358b113fdcb20"
+  },
+  "resources": [
+    {
+      "code": "BOOT-5AX-BC-TRUNNION",
+      "kind": "machine",
+      "definition": "definitions/machines/boot-5ax-bc-trunnion.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/machines/bc-trunnion/Base_Bed.step",
+      "byteSize": 65343,
+      "sha256": "a06aa5163d5d108f2e896552c22bba7b176735bf9ea4feab3d9448b8ef11c2bb",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Y_Rails.step",
+      "byteSize": 32933,
+      "sha256": "43664146b836f1e8ade119a82a52dcdc7387a786f639c3a1e9e0077d61b5ed3a",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_Y_Saddle.step",
+      "byteSize": 15607,
+      "sha256": "8c2876717bb746bea761f3153e83e97794bb707bad683cc8a25864ed13e06212",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/X_Rail.step",
+      "byteSize": 15599,
+      "sha256": "f7564330c9117ac8e17535c19be2a03b82a78a2616ad3f4f24e38a188ed6ef50",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_X_Bridge.step",
+      "byteSize": 15582,
+      "sha256": "3dcb03eba754dc0034a5f49924a0bc50ce73dadf8e31d0073469ccaaf46a4f64",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Z_Rails.step",
+      "byteSize": 32847,
+      "sha256": "8893f183bc9a8aa8f7b700cb5a8a261008513f6c0c859b17859b6858917f6c48",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_Z_Head.step",
+      "byteSize": 15565,
+      "sha256": "0170020a83b93a7413c8a2747ca3eacfe36a79bedb828cc4314c77d583023b6a",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Head_Cap.step",
+      "byteSize": 15578,
+      "sha256": "2ff8c11ed96d658ec7318b9c3f2a7d8647b3634a09253a721551353f9ec46ff3",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/ToolMount.step",
+      "byteSize": 5716,
+      "sha256": "d541ab761f8a1979ad559563158f95522e348b94fc3f0e4f247aa5c2634cd5dd",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_B_Trunnion.step",
+      "byteSize": 48808,
+      "sha256": "49073cc95950951293dfe90ddbbace097d1ddeedb23af43a95041b5cc96c29d3",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/B_Pins.step",
+      "byteSize": 13076,
+      "sha256": "b63a1b7469aac257b2515cef68eb752c1115003dd47782f0b2c9506e50c0c921",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Axis_C_Platter.step",
+      "byteSize": 448520,
+      "sha256": "77a777aaa7e1a655543fbff92e1e0e58958a193bc950cab9af00a0b0ccc33370",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/machines/bc-trunnion/Platter_Marks.step",
+      "byteSize": 411481,
+      "sha256": "ee7f810c9ebb137f5e245af1343dd15c71c8d8a76add58fa1b10e370bf745af1",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "definitions/machines/boot-5ax-bc-trunnion.json",
+      "byteSize": 17664,
+      "sha256": "a33c29d6823753d017b6bedcb65c0b045c38cfc4948cbe6afcf38f8b02ffae7e",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    },
+    {
+      "path": "assets/previews/machines/boot-5ax-bc-trunnion.json",
+      "byteSize": 2613,
+      "sha256": "a35ad9a6da9bf469c1d8d963b8041ac6c068f19b4a5a1c19c2e74a129b819aa8",
+      "source": "User-supplied BC trunnion JSON and HTML prototype, local concept reconstruction",
+      "license": "licenses/source-notes.md"
+    }
+  ]
+}
