@@ -1,0 +1,505 @@
+{
+  "code": "BOOT-4AX-A",
+  "kind": "machine",
+  "name": "默认的四轴机床",
+  "description": "BT40 / XYZ+A / 卧式转台，供 Procet 资源和运动验证。",
+  "geometryStatus": "available",
+  "parameters": {
+    "machineKind": "vertical_machining_center",
+    "controllerFamily": "other",
+    "controllerModel": "通用参考控制器（未配后置）",
+    "spindleInterface": "bt40",
+    "spindleMaxRpm": 12000,
+    "maxCuttingFeedMmPerMin": 10000,
+    "maxRapidFeedMmPerMin": 24000,
+    "machineFrame": {
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "xAxis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "zAxis": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    },
+    "spindleToolMount": {
+      "spindleComponentId": "spindle",
+      "frame": {
+        "origin": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "xAxis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "zAxis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "convention": "tool_assembly_gauge_plane"
+    },
+    "initialPositionMm": {
+      "x": 0,
+      "y": 0,
+      "z": 680
+    },
+    "toolChangePositionMm": {
+      "x": 0,
+      "y": 0,
+      "z": 680
+    },
+    "notes": "自建参考机床，非 OEM、非标定。XYZ=850/500/500 mm。A 绕 +X，±180°、20 rpm 为模拟值。卡盘 Ø200；尾座不随 A。仅显示几何，不作为碰撞或生产 NC 授权。",
+    "axes": [
+      {
+        "id": "axis-x",
+        "ordinal": 0,
+        "code": "X",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "minMm": -425,
+            "maxMm": 425,
+            "homeMm": 0,
+            "maxFeedMmPerMin": 24000
+          }
+        }
+      },
+      {
+        "id": "axis-y",
+        "ordinal": 1,
+        "code": "Y",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "minMm": -250,
+            "maxMm": 250,
+            "homeMm": 0,
+            "maxFeedMmPerMin": 24000
+          }
+        }
+      },
+      {
+        "id": "axis-z",
+        "ordinal": 2,
+        "code": "Z",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "minMm": -500,
+            "maxMm": 0,
+            "homeMm": 0,
+            "maxFeedMmPerMin": 20000
+          }
+        }
+      },
+      {
+        "id": "axis-a",
+        "ordinal": 3,
+        "code": "A",
+        "motion": {
+          "kind": "rotary",
+          "parameters": {
+            "direction": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "pivotMm": {
+              "x": -315,
+              "y": 0,
+              "z": 155
+            },
+            "minRad": -3.141592653589793,
+            "maxRad": 3.141592653589793,
+            "homeRad": 0,
+            "maxSpeedRadPerMin": 125.66370614359172
+          }
+        }
+      }
+    ],
+    "components": [
+      {
+        "id": "bed",
+        "ordinal": 0,
+        "name": "床身及 Y 轴导轨",
+        "kind": "base",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "column",
+        "ordinal": 1,
+        "name": "立柱及 Z 轴导轨",
+        "kind": "column",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 540,
+            "z": -280
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "bed"
+      },
+      {
+        "id": "saddle",
+        "ordinal": 2,
+        "name": "Y 滑座及 X 导轨",
+        "kind": "saddle",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": -250
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "bed",
+        "drivenAxisId": "axis-y"
+      },
+      {
+        "id": "table",
+        "ordinal": 3,
+        "name": "X 工作台",
+        "kind": "table",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 250
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "saddle",
+        "drivenAxisId": "axis-x"
+      },
+      {
+        "id": "a-housing",
+        "ordinal": 4,
+        "name": "A 轴固定壳体",
+        "kind": "other",
+        "localFrame": {
+          "origin": {
+            "x": -450,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "table"
+      },
+      {
+        "id": "a-chuck",
+        "ordinal": 5,
+        "name": "A 轴旋转卡盘及工件安装面",
+        "kind": "rotary_table",
+        "localFrame": {
+          "origin": {
+            "x": 135,
+            "y": 0,
+            "z": 155
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "a-housing",
+        "drivenAxisId": "axis-a"
+      },
+      {
+        "id": "tailstock",
+        "ordinal": 6,
+        "name": "可选尾座，固定于工作台",
+        "kind": "other",
+        "localFrame": {
+          "origin": {
+            "x": 440,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "table"
+      },
+      {
+        "id": "head",
+        "ordinal": 7,
+        "name": "Z 主轴箱",
+        "kind": "spindle_head",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": -540,
+            "z": 960
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "column",
+        "drivenAxisId": "axis-z"
+      },
+      {
+        "id": "spindle",
+        "ordinal": 8,
+        "name": "BT40 主轴鼻端",
+        "kind": "spindle",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        },
+        "parentComponentId": "head"
+      }
+    ],
+    "envelopes": [
+      {
+        "id": "env-work",
+        "kind": "work_envelope",
+        "minMm": {
+          "x": -425,
+          "y": -250,
+          "z": 0
+        },
+        "maxMm": {
+          "x": 425,
+          "y": 250,
+          "z": 310
+        }
+      },
+      {
+        "id": "env-tool",
+        "kind": "tool_motion_envelope",
+        "minMm": {
+          "x": -425,
+          "y": -250,
+          "z": 180
+        },
+        "maxMm": {
+          "x": 425,
+          "y": 250,
+          "z": 680
+        }
+      }
+    ]
+  },
+  "geometry": {
+    "fidelity": "reference_geometry",
+    "registrationStatus": "unverified",
+    "components": [
+      {
+        "componentId": "bed",
+        "display": "assets/machines/four-axis/bed.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 642181,
+        "sha256": "014afcb534dd69236df91ab58916f02a530f2ba2c1211a63258139698d7c265f",
+        "displayColor": "#324658",
+        "name": "床身及 Y 轴导轨"
+      },
+      {
+        "componentId": "column",
+        "display": "assets/machines/four-axis/column.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 371447,
+        "sha256": "3edb7626f2560e8227f091ff8f66db79db9519472f8c1c0d9f777e6445f5747c",
+        "displayColor": "#5d7788",
+        "name": "立柱及 Z 轴导轨"
+      },
+      {
+        "componentId": "saddle",
+        "display": "assets/machines/four-axis/saddle.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 251979,
+        "sha256": "65a0b27b6f0ce70431187e0d6b380ae92677eb3e9302ba9c04db67424f71b5ea",
+        "displayColor": "#4f8b97",
+        "name": "Y 滑座及 X 导轨"
+      },
+      {
+        "componentId": "table",
+        "display": "assets/machines/four-axis/table.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 559479,
+        "sha256": "251b3c35af27b53bd50dffe04cae9652417b4d7ccc531fd009aca6359f02bc18",
+        "displayColor": "#aebec7",
+        "name": "X 工作台"
+      },
+      {
+        "componentId": "a-housing",
+        "display": "assets/machines/four-axis/a-housing.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 268285,
+        "sha256": "e205f7de0b96b5dc618133ca6f83fc32a85921580af6c8b67b46a531a8e3cdba",
+        "displayColor": "#2a3b49",
+        "name": "A 轴固定壳体"
+      },
+      {
+        "componentId": "a-chuck",
+        "display": "assets/machines/four-axis/a-chuck.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 530982,
+        "sha256": "6bfb00ebe8c50deccdf64e3e671ebe7ac1c4fa06767f617f97e51b149120823b",
+        "displayColor": "#e3a15b",
+        "name": "A 轴旋转卡盘及工件安装面"
+      },
+      {
+        "componentId": "tailstock",
+        "display": "assets/machines/four-axis/tailstock.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 148382,
+        "sha256": "e40744d8e529b8e31e420915d73f614fca08c07314b26cffb064070559918a60",
+        "displayColor": "#2a3b49",
+        "name": "可选尾座，固定于工作台"
+      },
+      {
+        "componentId": "head",
+        "display": "assets/machines/four-axis/head.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 267287,
+        "sha256": "96bce89d2c300ca2261e472dc9b6eeedeada2fb142941f8deb07650c51f3bd6d",
+        "displayColor": "#849fac",
+        "name": "Z 主轴箱"
+      },
+      {
+        "componentId": "spindle",
+        "display": "assets/machines/four-axis/spindle.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "byteSize": 102210,
+        "sha256": "61f1f826d2b6be3bd043f714fea38cf7428bc8c5e4ffd14bd0be7dabf6408c1a",
+        "displayColor": "#aebec7",
+        "name": "BT40 主轴鼻端"
+      }
+    ]
+  },
+  "presetId": "default_4axis_a"
+}

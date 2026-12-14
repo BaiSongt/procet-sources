@@ -1,0 +1,728 @@
+{
+  "code": "BOOT-5AX-BC-TRUNNION",
+  "kind": "machine",
+  "name": "默认的五轴AC摇篮机床",
+  "presetId": "default_5axis_bc_trunnion",
+  "description": "BT40 主轴，左右支承的 A/C 摇篮转台。A 绕机器 +X，C 绕局部 +Z。仅供显示，未标定，不含碰撞模型。",
+  "parameters": {
+    "machineKind": "vertical_machining_center",
+    "controllerFamily": "other",
+    "controllerModel": "通用五轴控制器（待确认）",
+    "spindleInterface": "bt40",
+    "spindleMaxRpm": 8100,
+    "maxCuttingFeedMmPerMin": 1,
+    "maxRapidFeedMmPerMin": 22900,
+    "machineFrame": {
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "xAxis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "zAxis": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    },
+    "spindleToolMount": {
+      "spindleComponentId": "ToolMount",
+      "frame": {
+        "origin": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "xAxis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "zAxis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "convention": "tool_assembly_gauge_plane"
+    },
+    "initialPositionMm": {
+      "x": 0,
+      "y": 0,
+      "z": 450
+    },
+    "toolChangePositionMm": {
+      "x": 0,
+      "y": 0,
+      "z": 788
+    },
+    "notes": "默认的五轴AC摇篮机床。刀具侧 Y→X→Z，工件侧 A→C，Ø500 mm 转台安装面中心为 MRZP。C 连续回转以 ±36000° 表示。资料标注最大回转直径 686 mm，主轴 22.4 kW、122 N·m，30 刀位，刀具最大直径 64 mm、长度 305 mm。G234、G254、G54–G59 仅作控制器资料。最大切削进给 1 mm/min 与换刀点 (0,0,788) 为待填写的占位值。包络为行程参考。未标定，仅供显示与运动学检查。",
+    "axes": [
+      {
+        "id": "axis-x",
+        "ordinal": 0,
+        "code": "X",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "minMm": -381,
+            "maxMm": 381,
+            "homeMm": 0,
+            "maxFeedMmPerMin": 22900
+          }
+        }
+      },
+      {
+        "id": "axis-y",
+        "ordinal": 1,
+        "code": "Y",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "minMm": -254,
+            "maxMm": 254,
+            "homeMm": 0,
+            "maxFeedMmPerMin": 22900
+          }
+        }
+      },
+      {
+        "id": "axis-z",
+        "ordinal": 2,
+        "code": "Z",
+        "motion": {
+          "kind": "linear",
+          "parameters": {
+            "direction": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "minMm": 280,
+            "maxMm": 788,
+            "homeMm": 788,
+            "maxFeedMmPerMin": 22900
+          }
+        }
+      },
+      {
+        "id": "axis-a",
+        "ordinal": 3,
+        "code": "A",
+        "motion": {
+          "kind": "rotary",
+          "parameters": {
+            "direction": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "pivotMm": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "minRad": -0.6108652381980153,
+            "maxRad": 2.0943951023931953,
+            "homeRad": 0,
+            "maxSpeedRadPerMin": 52.35987755982988
+          }
+        }
+      },
+      {
+        "id": "axis-c",
+        "ordinal": 4,
+        "code": "C",
+        "motion": {
+          "kind": "rotary",
+          "parameters": {
+            "direction": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "pivotMm": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "minRad": -628.3185307179587,
+            "maxRad": 628.3185307179587,
+            "homeRad": 0,
+            "maxSpeedRadPerMin": 52.35987755982988
+          }
+        }
+      }
+    ],
+    "components": [
+      {
+        "id": "Base_Bed",
+        "ordinal": 0,
+        "name": "床身、立柱与摇篮支座",
+        "kind": "base",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Y_Rails",
+        "ordinal": 1,
+        "name": "Y 轴导轨",
+        "kind": "other",
+        "parentComponentId": "Base_Bed",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Axis_Y_Saddle",
+        "ordinal": 2,
+        "name": "Y 轴滑座",
+        "kind": "saddle",
+        "parentComponentId": "Base_Bed",
+        "drivenAxisId": "axis-y",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "X_Rail",
+        "ordinal": 3,
+        "name": "X 轴导轨",
+        "kind": "other",
+        "parentComponentId": "Axis_Y_Saddle",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Axis_X_Bridge",
+        "ordinal": 4,
+        "name": "X 轴滑台",
+        "kind": "saddle",
+        "parentComponentId": "Axis_Y_Saddle",
+        "drivenAxisId": "axis-x",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Z_Rails",
+        "ordinal": 5,
+        "name": "Z 轴导轨",
+        "kind": "other",
+        "parentComponentId": "Axis_X_Bridge",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Axis_Z_Head",
+        "ordinal": 6,
+        "name": "Z 轴主轴箱",
+        "kind": "spindle_head",
+        "parentComponentId": "Axis_X_Bridge",
+        "drivenAxisId": "axis-z",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 788
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Head_Cap",
+        "ordinal": 7,
+        "name": "主轴箱饰带",
+        "kind": "other",
+        "parentComponentId": "Axis_Z_Head",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "ToolMount",
+        "ordinal": 8,
+        "name": "BT40 主轴鼻端",
+        "kind": "spindle",
+        "parentComponentId": "Axis_Z_Head",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Axis_B_Trunnion",
+        "ordinal": 9,
+        "name": "A 轴摇篮",
+        "kind": "rotary_table",
+        "parentComponentId": "Base_Bed",
+        "drivenAxisId": "axis-a",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "B_Pins",
+        "ordinal": 10,
+        "name": "摇篮耳轴",
+        "kind": "other",
+        "parentComponentId": "Axis_B_Trunnion",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Axis_C_Platter",
+        "ordinal": 11,
+        "name": "C 轴 Ø500 转台与工件安装面",
+        "kind": "rotary_table",
+        "parentComponentId": "Axis_B_Trunnion",
+        "drivenAxisId": "axis-c",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "Platter_Marks",
+        "ordinal": 12,
+        "name": "转台角度刻线",
+        "kind": "other",
+        "parentComponentId": "Axis_C_Platter",
+        "localFrame": {
+          "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "xAxis": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "zAxis": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        }
+      }
+    ],
+    "envelopes": [
+      {
+        "id": "env-tool",
+        "kind": "tool_motion_envelope",
+        "minMm": {
+          "x": -381,
+          "y": -254,
+          "z": 280
+        },
+        "maxMm": {
+          "x": 381,
+          "y": 254,
+          "z": 788
+        }
+      },
+      {
+        "id": "env-work",
+        "kind": "work_envelope",
+        "minMm": {
+          "x": -250,
+          "y": -250,
+          "z": 0
+        },
+        "maxMm": {
+          "x": 250,
+          "y": 250,
+          "z": 508
+        }
+      }
+    ]
+  },
+  "geometry": {
+    "fidelity": "reference_geometry",
+    "registrationStatus": "unverified",
+    "components": [
+      {
+        "componentId": "Base_Bed",
+        "name": "床身、立柱与摇篮支座",
+        "display": "assets/machines/bc-trunnion/Base_Bed.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "35e0b9624e8fcb1739be7d0cd01f63461d6887e6934cd7887b88e2bda566db0f",
+        "byteSize": 2261468,
+        "displayColor": "#263c48"
+      },
+      {
+        "componentId": "Y_Rails",
+        "name": "Y 轴导轨",
+        "display": "assets/machines/bc-trunnion/Y_Rails.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "ab364c4264686d0d9ca950cf185014cb44edfef54f2026b68e4bf6535e5faf1e",
+        "byteSize": 125977,
+        "displayColor": "#91a7b2"
+      },
+      {
+        "componentId": "Axis_Y_Saddle",
+        "name": "Y 轴滑座",
+        "display": "assets/machines/bc-trunnion/Axis_Y_Saddle.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "1497fd69c53ede5dcb82b4f7cee3c5e89850258dc203e86392d83d8eb120ffb9",
+        "byteSize": 270259,
+        "displayColor": "#3d929b"
+      },
+      {
+        "componentId": "X_Rail",
+        "name": "X 轴导轨",
+        "display": "assets/machines/bc-trunnion/X_Rail.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "3555ac18b6b3105126d2741d0f323ccf3044280247ae54ceb2354f83f8b27a87",
+        "byteSize": 66884,
+        "displayColor": "#91a7b2"
+      },
+      {
+        "componentId": "Axis_X_Bridge",
+        "name": "X 轴滑台",
+        "display": "assets/machines/bc-trunnion/Axis_X_Bridge.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "267acf44f99f4ddc07ec9d523e762f94469527cef190a46e6fde0fb52c2ae6bc",
+        "byteSize": 208668,
+        "displayColor": "#405662"
+      },
+      {
+        "componentId": "Z_Rails",
+        "name": "Z 轴导轨",
+        "display": "assets/machines/bc-trunnion/Z_Rails.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "d8ccadcf04fd0172a0b41db344df844e390dd0021e8c4444565e366fd9cbb0ac",
+        "byteSize": 66756,
+        "displayColor": "#91a7b2"
+      },
+      {
+        "componentId": "Axis_Z_Head",
+        "name": "Z 轴主轴箱",
+        "display": "assets/machines/bc-trunnion/Axis_Z_Head.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "96ee43e3d16cee7817f2342bfe3d9c4fc790c2c9a09d75d82f2c666aff4aa2ed",
+        "byteSize": 378905,
+        "displayColor": "#405662"
+      },
+      {
+        "componentId": "Head_Cap",
+        "name": "主轴箱饰带",
+        "display": "assets/machines/bc-trunnion/Head_Cap.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "175fa83534e9869b977eecb37af0c2bd06c88f222a261a391778b79d05b8db45",
+        "byteSize": 82346,
+        "displayColor": "#e69d4e"
+      },
+      {
+        "componentId": "ToolMount",
+        "name": "BT40 主轴鼻端",
+        "display": "assets/machines/bc-trunnion/ToolMount.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "8e4e5648965bb353a056e9ad2441fd59a7f19ee0ea3e679c53ce321805868c08",
+        "byteSize": 114546,
+        "displayColor": "#405662"
+      },
+      {
+        "componentId": "Axis_B_Trunnion",
+        "name": "A 轴摇篮",
+        "display": "assets/machines/bc-trunnion/Axis_B_Trunnion.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "898b89d9d90ce6a17cf2be2e7a668d227ea5fc7fd36f0a81faa4419300d22961",
+        "byteSize": 107187,
+        "displayColor": "#405662"
+      },
+      {
+        "componentId": "B_Pins",
+        "name": "摇篮耳轴",
+        "display": "assets/machines/bc-trunnion/B_Pins.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "4b5e349732eedef109e65378b175881d0420a0466594335a417609f68fbf007a",
+        "byteSize": 14367,
+        "displayColor": "#91a7b2"
+      },
+      {
+        "componentId": "Axis_C_Platter",
+        "name": "C 轴 Ø500 转台与工件安装面",
+        "display": "assets/machines/bc-trunnion/Axis_C_Platter.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "37c55c791266dbe72c7a31b16dee2bc1ef663f1f8d740935fd63ee9ef8db4099",
+        "byteSize": 292394,
+        "displayColor": "#405662"
+      },
+      {
+        "componentId": "Platter_Marks",
+        "name": "转台角度刻线",
+        "display": "assets/machines/bc-trunnion/Platter_Marks.step",
+        "geometryBinding": {
+          "coordinateMode": "component_local"
+        },
+        "sha256": "f241f1c4b5a67ae0f8e7e2502186b7cb186d509c1cffb96d2dd0baa804c78f55",
+        "byteSize": 687802,
+        "displayColor": "#e69d4e"
+      }
+    ]
+  },
+  "geometryStatus": "available",
+  "source": {
+    "inputs": [
+      {
+        "format": "json",
+        "sha256": "94f57d3853a3913ef913e8bce173829909ae68407a128284ff344ee99c7306be"
+      },
+      {
+        "format": "html",
+        "sha256": "7ed1083a2a49e0c3bbc30cfd525f792a3f05ff0c8bcdb125690649a47ed412b5"
+      }
+    ],
+    "kinematics": "TABLE_TABLE_AC",
+    "coordinateSystem": "Z_UP_RIGHT_HANDED",
+    "mounts": {
+      "tool_mount": {
+        "node": "ToolMount",
+        "taper": "BT40",
+        "gage_offset_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      "part_mount": {
+        "node": "PartMount",
+        "platter_diameter_mm": 500,
+        "max_swing_mm": 686,
+        "mrzp_to_platter_offset_mm": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "spindle": {
+      "max_rpm": 8100,
+      "power_kw": 22.4,
+      "max_torque_nm": 122,
+      "atc_capacity": 30,
+      "max_tool_diameter_mm": 64,
+      "max_tool_length_mm": 305
+    },
+    "controller": {
+      "rtcp_code": "G234",
+      "tilted_workplane_code": "G254",
+      "wcs_codes": [
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G58",
+        "G59"
+      ]
+    },
+    "continuousAxes": [
+      "C"
+    ]
+  }
+}

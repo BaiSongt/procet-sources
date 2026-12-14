@@ -15,7 +15,7 @@ const merge = (old, updates, key) => {
 export async function buildDefault(versions) {
   const [baseArchive, outputArchive] = process.argv.slice(2).map(path => resolve(path));
   if (!baseArchive || !outputArchive) {
-    throw new Error(`用法：node build-default.mjs <cam-default-0.2.14.zip> <cam-default-${versions.at(-1)}.zip>`);
+    throw new Error(`用法：node build-default.mjs <base.zip> <cam-default-${versions.at(-1)}.zip>`);
   }
   if (await access(outputArchive).then(() => true, () => false)) throw new Error("输出 ZIP 已存在");
   const updates = new Map();

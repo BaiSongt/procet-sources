@@ -1,0 +1,94 @@
+{
+  "parts": [
+    {
+      "path": "assets/machines/four-axis/bed.step",
+      "name": "床身及 Y 轴导轨",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#324658"
+    },
+    {
+      "path": "assets/machines/four-axis/column.step",
+      "name": "立柱及 Z 轴导轨",
+      "translationMm": [
+        0,
+        540,
+        -280
+      ],
+      "color": "#5d7788"
+    },
+    {
+      "path": "assets/machines/four-axis/saddle.step",
+      "name": "Y 滑座及 X 导轨",
+      "translationMm": [
+        0,
+        0,
+        -250
+      ],
+      "color": "#4f8b97"
+    },
+    {
+      "path": "assets/machines/four-axis/table.step",
+      "name": "X 工作台",
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aebec7"
+    },
+    {
+      "path": "assets/machines/four-axis/a-housing.step",
+      "name": "A 轴固定壳体",
+      "translationMm": [
+        -450,
+        0,
+        0
+      ],
+      "color": "#2a3b49"
+    },
+    {
+      "path": "assets/machines/four-axis/a-chuck.step",
+      "name": "A 轴旋转卡盘及工件安装面",
+      "translationMm": [
+        -315,
+        0,
+        155
+      ],
+      "color": "#e3a15b"
+    },
+    {
+      "path": "assets/machines/four-axis/tailstock.step",
+      "name": "可选尾座，固定于工作台",
+      "translationMm": [
+        440,
+        0,
+        0
+      ],
+      "color": "#2a3b49"
+    },
+    {
+      "path": "assets/machines/four-axis/head.step",
+      "name": "Z 主轴箱",
+      "translationMm": [
+        0,
+        0,
+        680
+      ],
+      "color": "#849fac"
+    },
+    {
+      "path": "assets/machines/four-axis/spindle.step",
+      "name": "BT40 主轴鼻端",
+      "translationMm": [
+        0,
+        0,
+        680
+      ],
+      "color": "#aebec7"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "base": {
+    "id": "cam-default",
+    "version": "0.2.21",
+    "archiveSha256": "8048952e14509bc4777d3baf635ff1e0578c43ad044573c5492f85e7da15630a",
+    "manifestSha256": "6be01849ebb8997f9e6924e96d2326ab6cfe76dcfa707ac039ba9094277371c8"
+  },
+  "target": {
+    "version": "0.2.24",
+    "compatibility": {
+      "minProcetVersion": "0.7.82",
+      "maxProcetVersionExclusive": "0.7.83"
+    },
+    "manifestSha256": "2697df178f39ef837d98344ec95141155dc094570a57a8ae5bfeecaf063fc126"
+  },
+  "resources": [
+    {
+      "code": "BOOT-4AX-A",
+      "kind": "machine",
+      "definition": "definitions/machines/boot-4ax-a.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/machines/four-axis/bed.step",
+      "byteSize": 642181,
+      "sha256": "014afcb534dd69236df91ab58916f02a530f2ba2c1211a63258139698d7c265f",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/column.step",
+      "byteSize": 371447,
+      "sha256": "3edb7626f2560e8227f091ff8f66db79db9519472f8c1c0d9f777e6445f5747c",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/saddle.step",
+      "byteSize": 251979,
+      "sha256": "65a0b27b6f0ce70431187e0d6b380ae92677eb3e9302ba9c04db67424f71b5ea",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/table.step",
+      "byteSize": 559479,
+      "sha256": "251b3c35af27b53bd50dffe04cae9652417b4d7ccc531fd009aca6359f02bc18",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/a-housing.step",
+      "byteSize": 268285,
+      "sha256": "e205f7de0b96b5dc618133ca6f83fc32a85921580af6c8b67b46a531a8e3cdba",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/a-chuck.step",
+      "byteSize": 530982,
+      "sha256": "6bfb00ebe8c50deccdf64e3e671ebe7ac1c4fa06767f617f97e51b149120823b",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/tailstock.step",
+      "byteSize": 148382,
+      "sha256": "e40744d8e529b8e31e420915d73f614fca08c07314b26cffb064070559918a60",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/head.step",
+      "byteSize": 267287,
+      "sha256": "96bce89d2c300ca2261e472dc9b6eeedeada2fb142941f8deb07650c51f3bd6d",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/machines/four-axis/spindle.step",
+      "byteSize": 102210,
+      "sha256": "61f1f826d2b6be3bd043f714fea38cf7428bc8c5e4ffd14bd0be7dabf6408c1a",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "definitions/machines/boot-4ax-a.json",
+      "byteSize": 11946,
+      "sha256": "edb027d45c73278bf70673e317e5bd4ed488fe10db1ec706410392de4a8331be",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    },
+    {
+      "path": "assets/previews/machines/boot-4ax-a.json",
+      "byteSize": 1823,
+      "sha256": "6aa14eee977f911b6dadd28af96ed01df1c574b87b93393a1bfcc573aa9ca506",
+      "source": "Original parametric reference geometry and data for this project",
+      "license": "User project internal reference; no OEM files included"
+    }
+  ]
+}
